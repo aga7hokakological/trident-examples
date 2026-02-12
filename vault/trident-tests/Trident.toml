@@ -1,0 +1,8 @@
+[fuzz.metrics]
+enabled = true
+
+
+[[fuzz.programs]]
+address = "7hpQ5PGwMzKqGTrbPJYP1B2QMSHoxUgF68aZwWVDTJXH"
+program = "../target/deploy/vault.so"
+ 
