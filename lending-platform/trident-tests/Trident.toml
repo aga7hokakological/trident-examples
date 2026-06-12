@@ -1,0 +1,8 @@
+[fuzz.metrics]
+enabled = true
+
+
+[[fuzz.programs]]
+address = "3j86D4zo8yc63aBx9DpkeacpSpNezHWvkF5NT3LTfANa"
+program = "../target/deploy/lending_platform.so"
+ 
